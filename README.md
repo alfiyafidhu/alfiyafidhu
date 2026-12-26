@@ -1,17 +1,36 @@
-## Hi there 👋
+# Hi, I'm Alfiya Fidhu 👋
 
-<!--
-**alfiyafidhu/alfiyafidhu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aspiring Data Analyst | M.Sc. Bioinformatics**
 
+I enjoy working with messy datasets, finding patterns and turning them into clear, useful insights. My background in life sciences and bioinformatics brings a research-oriented approach to business analytics.
 
+## Featured projects
 
-Data analyst in the making, with a bioinformatics background 🧬📊
-I like finding patterns in messy data and turning them into insights.
+| Project | Tools | What it demonstrates |
+| --- | --- | --- |
+| [E-commerce Revenue & Profitability](https://github.com/alfiyafidhu/alfiyafidhu/tree/main/projects/ecommerce) | Excel, Power Query, Power Pivot, DAX | Interactive dashboard, 24 analytical measures, sales and profitability analysis |
+| [Supply Chain & Commercial Analytics](https://github.com/alfiyafidhu/Supply-Chain-Data-Analysis) | MySQL, Excel, Power Query | Analysis of 180,519 records, sales, regional performance and delivery risk; project documentation |
+| [COVID-19 Weekly Death Trends](https://github.com/alfiyafidhu/alfiyafidhu/tree/main/projects/covid19-sql) | MySQL | Staging, data cleaning, relational modelling and reporting-grain validation |
+| [Python Data Analysis Portfolio](https://github.com/alfiyafidhu/Python) | pandas, NumPy, Matplotlib, Seaborn, SciPy | Five implemented freeCodeCamp projects with source code and supplied tests |
 
-🎓 M.Sc. Bioinformatics, Pondicherry University | Worked with transcriptomic data, differential expression & pathway analysis
-📊 Currently sharpening my SQL, Excel, Power BI & Python skills through hands on projects
-🔍 Exploring data cleaning, visualization, exploratory analysis & business insights
-🧬 Bringing my life science background into the world of data analytics
-🌱 Learning by building projects, working with real datasets and figuring things out along the way
-💬 Ask me about data analytics, bioinformatics, SQL or my journey from biology to data
+The case studies distinguish between published artifacts and work that still needs to be added. 
 
+## Technical skills
+
+- **Analytics:** data cleaning, validation, exploratory data analysis, KPI reporting and trend analysis
+- **Databases and programming:** SQL (MySQL), Python, R
+- **Business intelligence:** Excel, Power BI, Power Query, Power Pivot, DAX, data modelling and visualisation
+- **Bioinformatics:** transcriptomic data, differential gene expression and pathway analysis
+
+## Python practice and learning
+
+- [Python programming notebooks and assignments](https://github.com/alfiyafidhu/alfiyafidhu/tree/main/Python)
+- [Data analytics introductory notes](https://github.com/alfiyafidhu/Data-Analytics-Overview)
+- [freeCodeCamp data analysis projects](https://github.com/alfiyafidhu/Python)
+
+## Education and interests
+
+M.Sc. Bioinformatics — Pondicherry University  
+B.Sc. Microbiology — Calicut University
+
+I am building practical data analytics projects and exploring the intersection of data, business decision-making and life sciences.
