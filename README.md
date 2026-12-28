@@ -24,7 +24,7 @@ The case studies distinguish between published artifacts and work that still nee
 
 ## Power BI projects
 
-- [IT Job Market, Recruitment & Skill Requirements Analysis](https://github.com/alfiyafidhu/Power-BI-Projects/tree/main/it-job-market) — collaborative survey case study; publication of project artifacts is pending team approval.
+- [IT Job Market, Recruitment & Skill Requirements Analysis](https://github.com/alfiyafidhu/Power-BI-Projects/tree/main/it-job-market) — collaborative survey case study with approved aggregate findings from 50 responses; original report and row-level data remain private.
 - [AI Impact on Jobs & Salaries Dashboard](https://github.com/alfiyafidhu/Power-BI-Projects/tree/main/ai-impact-jobs-salaries) — Power BI project; original report and data-source documentation are pending publication.
 
 ## Technical skills
