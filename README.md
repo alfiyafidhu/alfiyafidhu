@@ -13,11 +13,10 @@ I enjoy working with messy datasets, finding patterns and turning them into clea
 | [COVID-19 Weekly Death Trends](https://github.com/alfiyafidhu/SQL-Projects/tree/main/covid19-weekly-death-trends) | MySQL | SQL script, relational modelling, reporting-grain validation, joins, functions and stored procedures |
 | [Python Data Analysis Portfolio](https://github.com/alfiyafidhu/Python) | pandas, NumPy, Matplotlib, Seaborn, SciPy | Five implemented freeCodeCamp projects with source code and supplied tests |
 
-The case studies distinguish between published artifacts and work that still needs to be added. 
+The case studies distinguish between published artifacts and work that still needs to be added.
 
 ## Analytics portfolios
 
-- [Excel Data Analytics](https://github.com/alfiyafidhu/Excel-Data-Analytics) — main projects, part projects and tool-based work.
 - [Power BI Projects](https://github.com/alfiyafidhu/Power-BI-Projects) — BI and dashboard case studies.
 - [SQL Projects](https://github.com/alfiyafidhu/SQL-Projects) — MySQL analysis and data preparation.
 - [Python](https://github.com/alfiyafidhu/Python) — programming practice and freeCodeCamp projects.
@@ -25,7 +24,7 @@ The case studies distinguish between published artifacts and work that still nee
 ## Power BI projects
 
 - [IT Job Market, Recruitment & Skill Requirements Analysis](https://github.com/alfiyafidhu/Power-BI-Projects/tree/main/it-job-market) — collaborative survey case study with approved aggregate findings from 50 responses; original report and row-level data remain private.
-- [Social Media Impact on Student Life](https://github.com/alfiyafidhu/Power-BI-Projects/tree/main/social-media-impact) — completed two-page Power BI dashboard on digital usage and academic impact; public artifacts pending data-sharing review.
+- [Social Media Impact on Student Life](https://github.com/alfiyafidhu/Power-BI-Projects/tree/main/social-media-impact) — completed two-page Power BI dashboard on digital usage and academic impact, with editable PBIX, approved synthetic source data, screenshots and verified aggregate summaries.
 
 ## Technical skills
 
