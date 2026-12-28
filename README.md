@@ -9,8 +9,8 @@ I enjoy working with messy datasets, finding patterns and turning them into clea
 | Project | Tools | What it demonstrates |
 | --- | --- | --- |
 | [E-commerce Revenue & Profitability](https://github.com/alfiyafidhu/Excel-Data-Analytics/tree/main/main-projects/ecommerce) | Excel, Power Query, Power Pivot, DAX | Interactive dashboard, 24 analytical measures, sales and profitability analysis |
-| [Supply Chain & Commercial Analytics](https://github.com/alfiyafidhu/Supply-Chain-Data-Analysis) | MySQL, Excel, Power Query | Analysis of 180,519 records, sales, regional performance and delivery risk; project documentation |
-| [COVID-19 Weekly Death Trends](https://github.com/alfiyafidhu/SQL-Projects/tree/main/covid19-weekly-death-trends) | MySQL | Staging, data cleaning, relational modelling and reporting-grain validation |
+| [Supply Chain & Commercial Analytics](https://github.com/alfiyafidhu/Supply-Chain-Data-Analysis) | MySQL, Excel, Power Query | Verified 180,519-record import, aggregate SQL analysis, sales, regional performance and delivery risk |
+| [COVID-19 Weekly Death Trends](https://github.com/alfiyafidhu/SQL-Projects/tree/main/covid19-weekly-death-trends) | MySQL | SQL script, relational modelling, reporting-grain validation, joins, functions and stored procedures |
 | [Python Data Analysis Portfolio](https://github.com/alfiyafidhu/Python) | pandas, NumPy, Matplotlib, Seaborn, SciPy | Five implemented freeCodeCamp projects with source code and supplied tests |
 
 The case studies distinguish between published artifacts and work that still needs to be added. 
@@ -25,7 +25,7 @@ The case studies distinguish between published artifacts and work that still nee
 ## Power BI projects
 
 - [IT Job Market, Recruitment & Skill Requirements Analysis](https://github.com/alfiyafidhu/Power-BI-Projects/tree/main/it-job-market) — collaborative survey case study with approved aggregate findings from 50 responses; original report and row-level data remain private.
-- [AI Impact on Jobs & Salaries Dashboard](https://github.com/alfiyafidhu/Power-BI-Projects/tree/main/ai-impact-jobs-salaries) — Power BI project; original report and data-source documentation are pending publication.
+- [Social Media Impact on Student Life](https://github.com/alfiyafidhu/Power-BI-Projects/tree/main/social-media-impact) — completed two-page Power BI dashboard on digital usage and academic impact; public artifacts pending data-sharing review.
 
 ## Technical skills
 
