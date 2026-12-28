@@ -8,21 +8,24 @@ I enjoy working with messy datasets, finding patterns and turning them into clea
 
 | Project | Tools | What it demonstrates |
 | --- | --- | --- |
-| [E-commerce Revenue & Profitability](https://github.com/alfiyafidhu/alfiyafidhu/tree/main/projects/ecommerce) | Excel, Power Query, Power Pivot, DAX | Interactive dashboard, 24 analytical measures, sales and profitability analysis |
+| [E-commerce Revenue & Profitability](https://github.com/alfiyafidhu/Excel-Data-Analytics/tree/main/main-projects/ecommerce) | Excel, Power Query, Power Pivot, DAX | Interactive dashboard, 24 analytical measures, sales and profitability analysis |
 | [Supply Chain & Commercial Analytics](https://github.com/alfiyafidhu/Supply-Chain-Data-Analysis) | MySQL, Excel, Power Query | Analysis of 180,519 records, sales, regional performance and delivery risk; project documentation |
-| [COVID-19 Weekly Death Trends](https://github.com/alfiyafidhu/alfiyafidhu/tree/main/projects/covid19-sql) | MySQL | Staging, data cleaning, relational modelling and reporting-grain validation |
+| [COVID-19 Weekly Death Trends](https://github.com/alfiyafidhu/SQL-Projects/tree/main/covid19-weekly-death-trends) | MySQL | Staging, data cleaning, relational modelling and reporting-grain validation |
 | [Python Data Analysis Portfolio](https://github.com/alfiyafidhu/Python) | pandas, NumPy, Matplotlib, Seaborn, SciPy | Five implemented freeCodeCamp projects with source code and supplied tests |
 
 The case studies distinguish between published artifacts and work that still needs to be added. 
 
-## Excel portfolio
+## Analytics portfolios
 
-[Browse main projects, project components and tool-based work](projects/excel/README.md).
+- [Excel Data Analytics](https://github.com/alfiyafidhu/Excel-Data-Analytics) — main projects, part projects and tool-based work.
+- [Power BI Projects](https://github.com/alfiyafidhu/Power-BI-Projects) — BI and dashboard case studies.
+- [SQL Projects](https://github.com/alfiyafidhu/SQL-Projects) — MySQL analysis and data preparation.
+- [Python](https://github.com/alfiyafidhu/Python) — programming practice and freeCodeCamp projects.
 
 ## Power BI projects
 
-- **IT Job Market, Recruitment & Skill Requirements Analysis** — collaborative survey case study; publication of project artifacts is pending team approval.
-- **AI Impact on Jobs & Salaries Dashboard** — Power BI project; original report and data-source documentation are pending publication.
+- [IT Job Market, Recruitment & Skill Requirements Analysis](https://github.com/alfiyafidhu/Power-BI-Projects/tree/main/it-job-market) — collaborative survey case study; publication of project artifacts is pending team approval.
+- [AI Impact on Jobs & Salaries Dashboard](https://github.com/alfiyafidhu/Power-BI-Projects/tree/main/ai-impact-jobs-salaries) — Power BI project; original report and data-source documentation are pending publication.
 
 ## Technical skills
 
@@ -33,7 +36,7 @@ The case studies distinguish between published artifacts and work that still nee
 
 ## Python practice and learning
 
-- [Python programming notebooks and assignments](https://github.com/alfiyafidhu/alfiyafidhu/tree/main/Python)
+- [Python programming notebooks and assignments](https://github.com/alfiyafidhu/Python/tree/main/practice)
 - [Data analytics introductory notes](https://github.com/alfiyafidhu/Data-Analytics-Overview)
 - [freeCodeCamp data analysis projects](https://github.com/alfiyafidhu/Python)
 
