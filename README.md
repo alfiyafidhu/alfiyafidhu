@@ -15,6 +15,15 @@ I enjoy working with messy datasets, finding patterns and turning them into clea
 
 The case studies distinguish between published artifacts and work that still needs to be added. 
 
+## Excel portfolio
+
+[Browse main projects, project components and tool-based work](projects/excel/README.md).
+
+## Power BI projects
+
+- **IT Job Market, Recruitment & Skill Requirements Analysis** — collaborative survey case study; publication of project artifacts is pending team approval.
+- **AI Impact on Jobs & Salaries Dashboard** — Power BI project; original report and data-source documentation are pending publication.
+
 ## Technical skills
 
 - **Analytics:** data cleaning, validation, exploratory data analysis, KPI reporting and trend analysis
